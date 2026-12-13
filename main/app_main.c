@@ -634,7 +634,7 @@ static page_t select_menu_option(ds_touch_sample_t tap)
 
 void app_main(void)
 {
-    printf("===== DesktopScreenLearn =====\n");
+    printf("===== DesktopScreen =====\n");
 
     ds_wifi_setup_info_t setup = ds_wifi_setup_start();
     ds_display_init();

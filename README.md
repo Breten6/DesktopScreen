@@ -1,4 +1,4 @@
-# DesktopScreenLearn
+# DesktopScreen
 
 ESP32 firmware for a 200 × 200 monochrome e-paper desktop display, built with ESP-IDF 4.4.8. It uses a text-only English interface with custom bitmap glyphs and a browser-based Wi-Fi setup form.
 
