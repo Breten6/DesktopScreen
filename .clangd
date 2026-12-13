@@ -1,0 +1,18 @@
+CompileFlags:
+  CompilationDatabase: build
+  Remove:
+    - -mlongcalls
+    - -fstrict-volatile-bitfields
+    - -fno-tree-switch-conversion
+    - -fno-jump-tables
+    - -Wno-frame-address
+    - -Wno-old-style-declaration
+    - -Wno-error=unused-but-set-variable
+    - -Werror=all
+    - -Werror
+  Add:
+    - --target=arm-none-eabi
+    - -Wno-unknown-warning-option
+    - -Wno-unknown-attributes
+    - -Wno-unused-command-line-argument
+    - -ferror-limit=0

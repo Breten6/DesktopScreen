@@ -1,0 +1,17 @@
+idf_component_register(
+    SRCS
+        "app_main.c"
+        "src/ds_files.c"
+        "src/ds_preferences.c"
+        "src/ds_web_data.c"
+        "src/ds_words.c"
+        "src/hal/ds_display.c"
+        "src/hal/ds_gpio.c"
+        "src/hal/ds_spi.c"
+        "src/hal/ds_touch.c"
+        "src/hal/ds_wifi_setup.c"
+    INCLUDE_DIRS
+        "."
+        "./include"
+        "./include/hal"
+)
